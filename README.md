@@ -14,19 +14,19 @@ My lab exercises and homework for **Programming for Data Analytics 1** (Ajman Un
 
 ## 📁 What's inside
 
-All files are in [`PDA1/`](PDA1).
+All files are in [`labs/`](labs).
 
 | Lab | Files |
 |-----|-------|
-| 1 | `Copy_of_Lab1_Exercises.ipynb`, `Lab1_Homework1_Part1 (1).ipynb` |
-| 2 | `Lab2_Excercicesdone.ipynb`, `Lab2_Homework1_Part2 (2).ipynb` |
-| 3 | `Lab3_doneExcercices.ipynb`, `Lab3_doneHomework1_Part3.ipynb` |
-| 4 | `Lab4_Part2_Homework2_Part2.ipynb` |
-| 5 | `Lab5_Excercices (1).ipynb`, `Lab5_2(Set)Exercise (1).ipynb`, `Lab5_Homework3 (1).ipynb` |
-| 6 | `lab6_excercices_(1).py` |
-| 7 | `Lab7_Excercices_part1_2022_2023_done.ipynb`, `lab7_part_2_homework_2022_2023_doneipynb.py` |
-| 8 | `Lab8_Exercises (1).ipynb` |
-| Extra | `Home_Work.ipynb` — additional exercises on lists, dictionaries and tuples |
+| 1 | [`lab-01-exercises.ipynb`](labs/lab-01-exercises.ipynb), [`lab-01-homework.ipynb`](labs/lab-01-homework.ipynb) |
+| 2 | [`lab-02-exercises.ipynb`](labs/lab-02-exercises.ipynb), [`lab-02-homework.ipynb`](labs/lab-02-homework.ipynb) |
+| 3 | [`lab-03-exercises.ipynb`](labs/lab-03-exercises.ipynb), [`lab-03-homework.ipynb`](labs/lab-03-homework.ipynb) |
+| 4 | [`lab-04-homework.ipynb`](labs/lab-04-homework.ipynb) |
+| 5 | [`lab-05-exercises.ipynb`](labs/lab-05-exercises.ipynb), [`lab-05-sets.ipynb`](labs/lab-05-sets.ipynb), [`lab-05-homework.ipynb`](labs/lab-05-homework.ipynb) |
+| 6 | [`lab_06_exercises.py`](labs/lab_06_exercises.py) |
+| 7 | [`lab-07-exercises.ipynb`](labs/lab-07-exercises.ipynb), [`lab_07_homework.py`](labs/lab_07_homework.py) |
+| 8 | [`lab-08-exercises.ipynb`](labs/lab-08-exercises.ipynb) |
+| Extra | [`extra-exercises.ipynb`](labs/extra-exercises.ipynb): additional exercises on lists, dictionaries and tuples |
 
 ## ▶️ Running
 
